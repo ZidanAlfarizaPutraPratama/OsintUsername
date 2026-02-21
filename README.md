@@ -1,7 +1,5 @@
 # 🔍 Simple OSINT Username Checker
 
-![OSINT Logo](https://raw.githubusercontent.com/Pax0r/OSINT-Logo/main/osint_logo.png)
-
 ## 📖 Tentang Proyek
 Skrip ini adalah alat investigasi **Open Source Intelligence (OSINT)** sederhana yang dirancang untuk melacak keberadaan sebuah *username* di berbagai platform media sosial populer secara otomatis.
 
